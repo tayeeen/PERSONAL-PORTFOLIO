@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfoliolism</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/60ec64055a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="logo.png" class="logo">
+            <ul>
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-text">
+            <h1>Hi, I'm <span>Sheryn Dano </span></h1>
+            <p>Web Designer</p>
+        </div>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="img2.png">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About <span> Me</span></h1>
+                <p>Hi! I'm Sheryn, a Web designer–developer who enjoys creating visually appealing and functional websites. I combine design and code to build user-friendly interfaces that work smoothly across all devices. With a solid eye for detail and a focus on clean structure, I aim to deliver websites that look good and perform well.</p>
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>UI/UX</span><br>Designing Web/App Interfaces</li>
+                        <li><span>Web Development</span><br>Web App Development</li>
+                        <li><span>App Development</span><br>Building Android/iOS apps</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2025</span><br>Designing Web for Client</li>
+                        <li><span>2025</span><br>Creating Web for a Company</li>
+                        <li><span>2025</span><br>Doing Projects related to Website</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2022-Present</span><br>BSIT in BISU Balilihan</li>
+                        <li><span>2021-2022</span><br>Hanopol National High School</li>
+                        <li><span>2017-2020</span><br>Pardo National High School</li>
+                        <li><span>2011-2016</span><br>Basak Community School</li>
+                    </ul>
+                </div>
+            </div> 
+        </div>
+    </div>
+</div>
+<!-- SERVICES -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My <span> Services</span></h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Design</h2>
+<!-- TO CHANGE -->
+                <p>I create clean and responsive website designs that are visually appealing and easy to use.
+                My goal is to design websites that look professional and work smoothly on all devices. </p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-crop"></i>
+                <h2>UI/UX Design</h2>
+<!-- TO CHANGE -->
+                <p>I design user-friendly interfaces with a focus on good layout, color balance, and usability.
+                I make sure users can easily navigate and enjoy their experience on the website or app. </p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>App Design</h2>
+<!-- TO CHANGE -->
+                <p>
+                I design simple and modern app interfaces that are easy to understand and use.
+                My designs focus on functionality, consistency, and a pleasant user experience.
+                </p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- PORTFOLIO -->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My <span>Work</span></h1>
+
+        <div class="work-list">
+
+            <!-- WORK 1 -->
+            <div class="work">
+                <img src="work2.png">
+                <div class="layer">
+                    <h3>Visual Assistant Website</h3>
+                    <p>
+                        A web-based project designed to help users access information easily through a simple and
+                        organized interface. This website focuses on accessibility, clarity, and user-friendly design.
+                    </p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+            <!-- WORK 2 (NOW SAME STYLE) -->
+            <div class="work">
+                <img src="work3.png">
+                <div class="layer">
+                    <h3>Ailin Website</h3>
+                    <p>
+                        A modern and visually pleasing website created with a clean layout and responsive design.
+                        The project highlights smooth navigation and an attractive presentation of content.
+                    </p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p> <i class="fa-solid fa-paper-plane"></i> sheryn_kariel.dano@bisu.edu.ph</p>
+                <p> <i class="fa-solid fa-square-phone"></i> 09289145492</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/sheryn.kariel.alforque.dano"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/sheraaiinn?igsh=cjl4b3FpNXVyOGZ1&utm_source=qr"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="https://github.com/tayeeen"><i class="fa-brands fa-square-github"></i></a>
+                    <a href="https://www.tiktok.com/@shawarmamwaaa?_r=1&_t=ZS-92F44QqHuyq"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2025 sheryn. All rights reserved.</p>
+    </div>
+</div>
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab")
+    }
+</script>
+</body>
+</html>
